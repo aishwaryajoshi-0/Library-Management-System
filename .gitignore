@@ -1,0 +1,31 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# Compiled Dynamic libraries
+*.dll
+*.so
+
+# Compiled Static libraries
+*.lib
+*.a
+
+# IDE specific files
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Build directories
+build/
+bin/
+debug/
+release/
+
+# OS specific files
+.DS_Store
+Thumbs.db
